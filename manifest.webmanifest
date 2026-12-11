@@ -1,0 +1,17 @@
+{
+  "name": "Fiqih Haid — Madzhab Syafi'i",
+  "short_name": "Fiqih Haid",
+  "description": "Alat bantu hitung haid, istihadhah, dan suci menurut madzhab Syafi'i.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#eceff5",
+  "theme_color": "#15735f",
+  "lang": "id",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
